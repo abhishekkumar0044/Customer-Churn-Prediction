@@ -8,3 +8,5 @@ joblib
 jupyter
 notebook
 ipykernel
+streamlit
+plotly
